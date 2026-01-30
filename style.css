@@ -1,0 +1,123 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+.h1{
+  background-color: #085070;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.img1{
+  width: 100%;
+}
+
+.puppy {
+  display: flex; 
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.box {
+  width: 24.2%;
+  height: 310px;
+  background-color:#f04d64;
+}
+
+.box p{
+  text-align: center;
+  font-size: 50px;
+}
+
+.h11{
+  padding: 20px;
+  text-align: center;
+}
+
+.puppy2{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.full-img {
+  display: block;      
+  width: 100%;        
+  
+}
+
+
+footer{
+  background-color: #085070;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+
+
+
+
+/* -----------------------------
+        RESPONSIVE DESIGN
+------------------------------- */
+
+/* --------- MOBILE (max 768px) --------- */
+@media (max-width: 768px) {
+
+  .puppy {
+    flex-direction: column;
+  }
+
+  .img1{
+    height: 200px;
+  }
+
+  .box  {
+    display: none;
+  }
+
+  .puppy img {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .puppy2 {
+    flex-direction: column;
+  }
+
+  .puppy2 img {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
+
+
+
+
+/* --------LAPTOP (min 1024px) ------------ */
+@media (min-width: 1024px) {
+  
+  .puppy img {
+    width: 25%;
+  }
+
+  .puppy2 img {
+    width: 30%;
+  }
+
+  .box {
+    width: 24.2%;
+    height: 320px;
+  }
+}

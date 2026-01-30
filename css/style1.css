@@ -1,0 +1,89 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+.header, .footer{
+  background-color: #085070;
+  color: white;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+
+.grid div{
+  text-align: center;
+  padding: 30px;
+}
+
+.grid{
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(8, auto) ;
+  grid-template-rows: repeat(6, auto) ;
+}
+
+
+.grid .header{
+  grid-column: 1/9;
+  grid-row: 1/2;
+}
+
+.grid .puppy{
+  grid-column: 1/9;
+  grid-row: 2/3;
+}
+
+.grid .puppy1{
+  grid-column: 2/4;
+  background-color: aqua;
+      grid-row: 3/4;
+}
+
+
+.grid .mssing{
+  grid-column: 4/6;
+  grid-row: 3/4;
+}
+
+
+.grid .puppy2{
+  grid-column: 6/8;
+    background-color: aqua;
+        grid-row: 3/4;
+        margin: 0 auto;
+}
+
+.more-puppies{
+  grid-column: 1/9;
+  grid-row: 4/5;
+    text-align: center;
+  padding: 30px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.grid .puppy3{
+  grid-column: 3/5;
+  background-color: aqua;
+  grid-row: 5/6;
+}
+
+.grid .puppy4{
+  grid-column: 5/7;
+  grid-row: 5/6;
+  background-color: aqua;
+}
+
+.grid .footer{
+  grid-column: 1/9;
+  grid-row: 6/7;
+}
+
+
+
+
